@@ -1,0 +1,91 @@
+:root {
+  --netflix-red: #e50914;
+  --netflix-black: #000000;
+  --netflix-dark-gray: #141414;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+
+  background: radial-gradient(circle, #1a1a1a 0%, #000000 100%) !important;
+  background-attachment: fixed;
+  color: white;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  min-height: 100vh;
+}
+
+.dashboard-action-card {
+  background-color: rgba(20, 20, 20, 0.7) !important; /* Semi-transparente */
+  backdrop-filter: blur(10px); /* Efecto cristal esmerilado */
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.dashboard-action-card:hover {
+  border-color: var(--netflix-red) !important;
+  transform: translateY(-5px);
+}
+
+/* Asegura que el fondo radial sea la base de todo */
+body {
+  background: radial-gradient(circle, #1a1a1a 0%, #000000 100%) !important;
+  color: #ffffff !important;
+}
+
+/* Fuerza las cards a ser oscuras */
+.card,
+.login-card,
+.dashboard-action-card {
+  background-color: rgba(20, 20, 20, 0.9) !important;
+  color: white !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+}
+
+/* Arreglo para inputs en modo oscuro */
+.form-control,
+.form-select {
+  background-color: #222 !important;
+  color: #fff !important;
+  border: 1px solid #444 !important;
+}
+
+.form-control:focus {
+  border-color: #e50914 !important;
+  box-shadow: 0 0 0 0.25rem rgba(229, 9, 20, 0.25) !important;
+}
+
+/* Evita que los labels o textos se pongan negros */
+label,
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+span {
+  color: #ffffff !important;
+}
+
+/* Mantener el gris para los textos secundarios */
+.text-muted {
+  color: #aaaaaa !important;
+}
+
+.fade-in-entry {
+  animation: fadeIn 0.8s ease forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
